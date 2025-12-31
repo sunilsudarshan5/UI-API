@@ -1,0 +1,459 @@
+2025-12-18 18:26:22 INFO  utils.LoggerUtil - Base setup completed
+2025-12-18 18:26:27 INFO  utils.LoggerUtil - GET Employees Response: {"status":"success","data":[{"id":1,"employee_name":"Tiger Nixon","employee_salary":"320800","employee_age":"61","profile_image":""},{"id":2,"employee_name":"Garrett Winters","employee_salary":"170750","employee_age":"63","profile_image":""},{"id":3,"employee_name":"Ashton Cox","employee_salary":"86000","employee_age":"66","profile_image":""},{"id":4,"employee_name":"Cedric Kelly","employee_salary":"433060","employee_age":"22","profile_image":""},{"id":5,"employee_name":"Airi Satou","employee_salary":"162700","employee_age":"33","profile_image":""},{"id":6,"employee_name":"Brielle Williamson","employee_salary":"372000","employee_age":"61","profile_image":""},{"id":7,"employee_name":"Herrod Chandler","employee_salary":"137500","employee_age":"59","profile_image":""},{"id":8,"employee_name":"Rhona Davidson","employee_salary":"327900","employee_age":"55","profile_image":""},{"id":9,"employee_name":"Colleen Hurst","employee_salary":"205500","employee_age":"39","profile_image":""},{"id":10,"employee_name":"Sonya Frost","employee_salary":"103600","employee_age":"23","profile_image":""},{"id":11,"employee_name":"Jena Gaines","employee_salary":"90560","employee_age":"30","profile_image":""},{"id":12,"employee_name":"Quinn Flynn","employee_salary":"342000","employee_age":"22","profile_image":""},{"id":13,"employee_name":"Charde Marshall","employee_salary":"470600","employee_age":"36","profile_image":""},{"id":14,"employee_name":"Haley Kennedy","employee_salary":"313500","employee_age":"43","profile_image":""},{"id":15,"employee_name":"Tatyana Fitzpatrick","employee_salary":"385750","employee_age":"19","profile_image":""},{"id":16,"employee_name":"Michael Silva","employee_salary":"198500","employee_age":"66","profile_image":""},{"id":17,"employee_name":"Paul Byrd","employee_salary":"725000","employee_age":"64","profile_image":""},{"id":18,"employee_name":"Gloria Little","employee_salary":"237500","employee_age":"59","profile_image":""},{"id":19,"employee_name":"Bradley Greer","employee_salary":"132000","employee_age":"41","profile_image":""},{"id":20,"employee_name":"Dai Rios","employee_salary":"217500","employee_age":"35","profile_image":""},{"id":21,"employee_name":"Jenette Caldwell","employee_salary":"345000","employee_age":"30","profile_image":""},{"id":22,"employee_name":"Yuri Berry","employee_salary":"675000","employee_age":"40","profile_image":""},{"id":23,"employee_name":"Caesar Vance","employee_salary":"106450","employee_age":"21","profile_image":""},{"id":24,"employee_name":"Doris Wilder","employee_salary":"85600","employee_age":"23","profile_image":""}],"message":"Successfully! All records has been fetched."}
+2025-12-18 19:07:27 INFO  utils.LoggerUtil - Base setup completed
+2025-12-18 19:07:33 INFO  utils.LoggerUtil - GET Employees Response: {"status":"success","data":{"id":247,"employee_name":"Young McLaughlin","employee_salary":"959297","employee_age":"41"},"message":"Successfully! Record has been added."}
+2025-12-18 19:08:09 INFO  utils.LoggerUtil - Base setup completed
+2025-12-18 19:08:12 INFO  utils.LoggerUtil - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
+2025-12-21 23:44:56 INFO  utils.LoggerUtil - Base setup completed
+2025-12-21 23:44:59 INFO  utils.LoggerUtil - GET Employees Response: {"status":"success","data":{"id":7364,"employee_name":"Rosaria Cremin","employee_salary":"854624","employee_age":"57"},"message":"Successfully! Record has been added."}
+2025-12-22 08:27:14 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:31:13 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:31:15 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":{"id":3584,"employee_name":"Robena Botsford","employee_salary":"634374","employee_age":"60"},"message":"Successfully! Record has been added."}
+2025-12-22 08:38:53 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:40:52 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":{"id":2155,"employee_name":"Mandie Hirthe","employee_salary":"577016","employee_age":"82"},"message":"Successfully! Record has been added."}
+2025-12-22 08:44:29 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:45:00 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:45:03 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":{"id":6473,"employee_name":"Rodolfo Harris","employee_salary":"644220","employee_age":"77"},"message":"Successfully! Record has been added."}
+2025-12-22 08:47:54 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:47:57 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":"6473","message":"Successfully! Record has been deleted"}
+2025-12-22 08:47:59 INFO  utils.Loggers - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
+2025-12-22 08:49:10 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:49:13 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":{"id":929482343,"employee_name":"Noe Auer","employee_salary":"375452","employee_age":"51"},"message":"Successfully! Record has been updated."}
+2025-12-22 08:50:05 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:50:08 INFO  utils.Loggers - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
+2025-12-22 08:52:28 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:52:46 INFO  utils.Loggers - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
+2025-12-22 08:54:25 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:54:27 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":[{"id":1,"employee_name":"Tiger Nixon","employee_salary":"320800","employee_age":"61","profile_image":""},{"id":2,"employee_name":"Garrett Winters","employee_salary":"170750","employee_age":"63","profile_image":""},{"id":3,"employee_name":"Ashton Cox","employee_salary":"86000","employee_age":"66","profile_image":""},{"id":4,"employee_name":"Cedric Kelly","employee_salary":"433060","employee_age":"22","profile_image":""},{"id":5,"employee_name":"Airi Satou","employee_salary":"162700","employee_age":"33","profile_image":""},{"id":6,"employee_name":"Brielle Williamson","employee_salary":"372000","employee_age":"61","profile_image":""},{"id":7,"employee_name":"Herrod Chandler","employee_salary":"137500","employee_age":"59","profile_image":""},{"id":8,"employee_name":"Rhona Davidson","employee_salary":"327900","employee_age":"55","profile_image":""},{"id":9,"employee_name":"Colleen Hurst","employee_salary":"205500","employee_age":"39","profile_image":""},{"id":10,"employee_name":"Sonya Frost","employee_salary":"103600","employee_age":"23","profile_image":""},{"id":11,"employee_name":"Jena Gaines","employee_salary":"90560","employee_age":"30","profile_image":""},{"id":12,"employee_name":"Quinn Flynn","employee_salary":"342000","employee_age":"22","profile_image":""},{"id":13,"employee_name":"Charde Marshall","employee_salary":"470600","employee_age":"36","profile_image":""},{"id":14,"employee_name":"Haley Kennedy","employee_salary":"313500","employee_age":"43","profile_image":""},{"id":15,"employee_name":"Tatyana Fitzpatrick","employee_salary":"385750","employee_age":"19","profile_image":""},{"id":16,"employee_name":"Michael Silva","employee_salary":"198500","employee_age":"66","profile_image":""},{"id":17,"employee_name":"Paul Byrd","employee_salary":"725000","employee_age":"64","profile_image":""},{"id":18,"employee_name":"Gloria Little","employee_salary":"237500","employee_age":"59","profile_image":""},{"id":19,"employee_name":"Bradley Greer","employee_salary":"132000","employee_age":"41","profile_image":""},{"id":20,"employee_name":"Dai Rios","employee_salary":"217500","employee_age":"35","profile_image":""},{"id":21,"employee_name":"Jenette Caldwell","employee_salary":"345000","employee_age":"30","profile_image":""},{"id":22,"employee_name":"Yuri Berry","employee_salary":"675000","employee_age":"40","profile_image":""},{"id":23,"employee_name":"Caesar Vance","employee_salary":"106450","employee_age":"21","profile_image":""},{"id":24,"employee_name":"Doris Wilder","employee_salary":"85600","employee_age":"23","profile_image":""}],"message":"Successfully! All records has been fetched."}
+2025-12-22 08:55:07 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:55:09 INFO  utils.Loggers - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
+2025-12-22 08:55:33 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:56:22 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:56:24 INFO  utils.Loggers - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
+2025-12-22 08:57:11 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:57:14 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":[{"id":1,"employee_name":"Tiger Nixon","employee_salary":"320800","employee_age":"61","profile_image":""},{"id":2,"employee_name":"Garrett Winters","employee_salary":"170750","employee_age":"63","profile_image":""},{"id":3,"employee_name":"Ashton Cox","employee_salary":"86000","employee_age":"66","profile_image":""},{"id":4,"employee_name":"Cedric Kelly","employee_salary":"433060","employee_age":"22","profile_image":""},{"id":5,"employee_name":"Airi Satou","employee_salary":"162700","employee_age":"33","profile_image":""},{"id":6,"employee_name":"Brielle Williamson","employee_salary":"372000","employee_age":"61","profile_image":""},{"id":7,"employee_name":"Herrod Chandler","employee_salary":"137500","employee_age":"59","profile_image":""},{"id":8,"employee_name":"Rhona Davidson","employee_salary":"327900","employee_age":"55","profile_image":""},{"id":9,"employee_name":"Colleen Hurst","employee_salary":"205500","employee_age":"39","profile_image":""},{"id":10,"employee_name":"Sonya Frost","employee_salary":"103600","employee_age":"23","profile_image":""},{"id":11,"employee_name":"Jena Gaines","employee_salary":"90560","employee_age":"30","profile_image":""},{"id":12,"employee_name":"Quinn Flynn","employee_salary":"342000","employee_age":"22","profile_image":""},{"id":13,"employee_name":"Charde Marshall","employee_salary":"470600","employee_age":"36","profile_image":""},{"id":14,"employee_name":"Haley Kennedy","employee_salary":"313500","employee_age":"43","profile_image":""},{"id":15,"employee_name":"Tatyana Fitzpatrick","employee_salary":"385750","employee_age":"19","profile_image":""},{"id":16,"employee_name":"Michael Silva","employee_salary":"198500","employee_age":"66","profile_image":""},{"id":17,"employee_name":"Paul Byrd","employee_salary":"725000","employee_age":"64","profile_image":""},{"id":18,"employee_name":"Gloria Little","employee_salary":"237500","employee_age":"59","profile_image":""},{"id":19,"employee_name":"Bradley Greer","employee_salary":"132000","employee_age":"41","profile_image":""},{"id":20,"employee_name":"Dai Rios","employee_salary":"217500","employee_age":"35","profile_image":""},{"id":21,"employee_name":"Jenette Caldwell","employee_salary":"345000","employee_age":"30","profile_image":""},{"id":22,"employee_name":"Yuri Berry","employee_salary":"675000","employee_age":"40","profile_image":""},{"id":23,"employee_name":"Caesar Vance","employee_salary":"106450","employee_age":"21","profile_image":""},{"id":24,"employee_name":"Doris Wilder","employee_salary":"85600","employee_age":"23","profile_image":""}],"message":"Successfully! All records has been fetched."}
+2025-12-22 08:59:17 INFO  utils.Loggers - Base setup completed
+2025-12-22 08:59:20 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":[{"id":1,"employee_name":"Tiger Nixon","employee_salary":"320800","employee_age":"61","profile_image":""},{"id":2,"employee_name":"Garrett Winters","employee_salary":"170750","employee_age":"63","profile_image":""},{"id":3,"employee_name":"Ashton Cox","employee_salary":"86000","employee_age":"66","profile_image":""},{"id":4,"employee_name":"Cedric Kelly","employee_salary":"433060","employee_age":"22","profile_image":""},{"id":5,"employee_name":"Airi Satou","employee_salary":"162700","employee_age":"33","profile_image":""},{"id":6,"employee_name":"Brielle Williamson","employee_salary":"372000","employee_age":"61","profile_image":""},{"id":7,"employee_name":"Herrod Chandler","employee_salary":"137500","employee_age":"59","profile_image":""},{"id":8,"employee_name":"Rhona Davidson","employee_salary":"327900","employee_age":"55","profile_image":""},{"id":9,"employee_name":"Colleen Hurst","employee_salary":"205500","employee_age":"39","profile_image":""},{"id":10,"employee_name":"Sonya Frost","employee_salary":"103600","employee_age":"23","profile_image":""},{"id":11,"employee_name":"Jena Gaines","employee_salary":"90560","employee_age":"30","profile_image":""},{"id":12,"employee_name":"Quinn Flynn","employee_salary":"342000","employee_age":"22","profile_image":""},{"id":13,"employee_name":"Charde Marshall","employee_salary":"470600","employee_age":"36","profile_image":""},{"id":14,"employee_name":"Haley Kennedy","employee_salary":"313500","employee_age":"43","profile_image":""},{"id":15,"employee_name":"Tatyana Fitzpatrick","employee_salary":"385750","employee_age":"19","profile_image":""},{"id":16,"employee_name":"Michael Silva","employee_salary":"198500","employee_age":"66","profile_image":""},{"id":17,"employee_name":"Paul Byrd","employee_salary":"725000","employee_age":"64","profile_image":""},{"id":18,"employee_name":"Gloria Little","employee_salary":"237500","employee_age":"59","profile_image":""},{"id":19,"employee_name":"Bradley Greer","employee_salary":"132000","employee_age":"41","profile_image":""},{"id":20,"employee_name":"Dai Rios","employee_salary":"217500","employee_age":"35","profile_image":""},{"id":21,"employee_name":"Jenette Caldwell","employee_salary":"345000","employee_age":"30","profile_image":""},{"id":22,"employee_name":"Yuri Berry","employee_salary":"675000","employee_age":"40","profile_image":""},{"id":23,"employee_name":"Caesar Vance","employee_salary":"106450","employee_age":"21","profile_image":""},{"id":24,"employee_name":"Doris Wilder","employee_salary":"85600","employee_age":"23","profile_image":""}],"message":"Successfully! All records has been fetched."}
+2025-12-30 15:34:06 INFO  utils.Loggers - Base setup completed
+2025-12-30 15:34:09 INFO  utils.Loggers - GET Employees Response: {"status":"success","data":{"id":9220,"employee_name":"Gerry Flatley","employee_salary":"832208","employee_age":"06"},"message":"Successfully! Record has been added."}
+2025-12-30 15:34:10 INFO  utils.Loggers - GET Employees Response: <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Too Many Requests</title>
+
+        <!-- Fonts -->
+        <link rel="dns-prefetch" href="//fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 100;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .code {
+                border-right: 2px solid;
+                font-size: 26px;
+                padding: 0 15px 0 15px;
+                text-align: center;
+            }
+
+            .message {
+                font-size: 18px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="code">
+                429            </div>
+
+            <div class="message" style="padding: 10px;">
+                Too Many Requests            </div>
+        </div>
+    </body>
+</html>
+
